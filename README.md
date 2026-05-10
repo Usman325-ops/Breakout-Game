@@ -1,6 +1,6 @@
-# 🎮 Breakout Game
+# 🎮 Prism Break Game
 
-A classic Breakout/Brick-breaker game built with Unity 2D.
+A classic Prism Break/Brick-breaker game built with Unity 2D.
 
 ## Features
 - 🧱 Colorful brick levels
